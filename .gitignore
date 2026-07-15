@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.db
+source.mp4
+ready/
